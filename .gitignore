@@ -1,0 +1,17 @@
+# IDE & 环境
+.spyproject/
+.spyderproject/
+__pycache__/
+*.pyc
+venv/
+env/
+.env
+
+# 数据与向量库本地挂载目录
+qdrant_data/
+*.csv
+*.json
+
+# 模型测试日志
+logs/
+langsmith_traces/
