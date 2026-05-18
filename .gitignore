@@ -14,4 +14,4 @@ qdrant_data/
 
 # 模型测试日志
 logs/
-langsmith_traces/
+langsmith_traces/main.py 
